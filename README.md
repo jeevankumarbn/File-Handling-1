@@ -1,2 +1,5 @@
-# File-Handling-1
-Create a File and Write  Ask user for 3 friend names. Write them into friends.txt, one per line.
+friends = list(input("Enter 3 friend names: ").split())
+
+with open("friends.txt", "w") as file:
+    for friend in friends[:3]:
+        file.write(f"{friend}\n")
